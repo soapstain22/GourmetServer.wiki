@@ -5,3 +5,4 @@ To claim a chunk for your town, type /t claim. It must be next to an existing cl
 * /town list to find towns.
 * /towny top to see the top towns.
 * /town claim to claim land for your town
+# Claims
