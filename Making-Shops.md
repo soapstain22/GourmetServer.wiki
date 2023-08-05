@@ -1,2 +1,2 @@
 To earn money, type /sell.
-* Using Essentials - https://wiki.citizensnpcs.co/Citizens_Wiki
+[Using Essentials](https://wiki.mc-ess.net/wiki/Sign_Tutorial#Signs)
