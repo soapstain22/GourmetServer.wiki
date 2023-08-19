@@ -25,9 +25,12 @@ Version: 0.18.0
 Publisher: Arcensoth
 VS Marketplace Link: https://marketplace.visualstudio.com/items?itemName=arcensoth.language-mcfunction
 
-Name: Minecraft Script
-Id: Stevertus.mcscript
-Description: Language support for the mcscript programming language
-Version: 0.0.3
-Publisher: Stevertus
+<br />
+<br />
+
+Name: Minecraft Script <br />
+Id: Stevertus.mcscript <br />
+Description: Language support for the mcscript programming language <br />
+Version: 0.0.3 <br />
+Publisher: Stevertus <br />
 VS Marketplace Link: https://marketplace.visualstudio.com/items?itemName=Stevertus.mcscript
