@@ -1,11 +1,11 @@
 Visual Studio Code is the go-to for editing server config files.
 
 Here are the following plugins that are important for editing.
-Name: Data-pack Helper Plus
-Id: SPGoding.datapack-language-server
-Description: Heavy language features for Minecraft: Java Edition data pack files
-Version: 3.4.16
-Publisher: SPGoding
+Name: Data-pack Helper Plus <br />
+Id: SPGoding.datapack-language-server <br />
+Description: Heavy language features for Minecraft: Java Edition data pack files <br />
+Version: 3.4.16 <br />
+Publisher: SPGoding <br />
 VS Marketplace Link: https://marketplace.visualstudio.com/items?itemName=SPGoding.datapack-language-server
 
 Name: MC Datapack Utility  
