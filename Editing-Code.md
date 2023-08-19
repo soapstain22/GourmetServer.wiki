@@ -6,14 +6,17 @@ Id: SPGoding.datapack-language-server <br />
 Description: Heavy language features for Minecraft: Java Edition data pack files <br />
 Version: 3.4.16 <br />
 Publisher: SPGoding <br />
-VS Marketplace Link: https://marketplace.visualstudio.com/items?itemName=SPGoding.datapack-language-server
+VS Marketplace Link: https://marketplace.visualstudio.com/items?itemName=SPGoding.datapack-language-server 
 
-Name: MC Datapack Utility  
-Id: ChenCMD.mc-datapack-utility
-Description: Extensions that provide multiple features that are useful for developing Minecraft: Java Edition Datapack
-Version: 2.1.11
-Publisher: Chen
-VS Marketplace Link: https://marketplace.visualstudio.com/items?itemName=ChenCMD.mc-datapack-utility
+<br />
+<br />
+
+Name: MC Datapack Utility <br />  
+Id: ChenCMD.mc-datapack-utility <br />
+Description: Extensions that provide multiple features that are useful for developing Minecraft: Java Edition Datapack <br />
+Version: 2.1.11 <br />
+Publisher: Chen <br />
+VS Marketplace Link: https://marketplace.visualstudio.com/items?itemName=ChenCMD.mc-datapack-utility <br />
 
 Name: language-mcfunction
 Id: arcensoth.language-mcfunction
