@@ -18,7 +18,7 @@ Version: 2.1.11 <br />
 Publisher: Chen <br />
 VS Marketplace Link: https://marketplace.visualstudio.com/items?itemName=ChenCMD.mc-datapack-utility <br />
 
-Name: language-mcfunction
+Name: language-mcfunction <br />
 Id: arcensoth.language-mcfunction
 Description: Syntax highlighting for mcfunction files.
 Version: 0.18.0
