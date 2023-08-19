@@ -8,7 +8,7 @@ Version: 3.4.16 <br />
 Publisher: SPGoding <br />
 VS Marketplace Link: https://marketplace.visualstudio.com/items?itemName=SPGoding.datapack-language-server <br /><br />
 
-Name: MC Datapack Utility <br />  
+Name: MC Datapack Utility
 Id: ChenCMD.mc-datapack-utility <br />
 Description: Extensions that provide multiple features that are useful for developing Minecraft: Java Edition Datapack <br />
 Version: 2.1.11 <br />
@@ -20,10 +20,7 @@ Id: arcensoth.language-mcfunction
 Description: Syntax highlighting for mcfunction files.
 Version: 0.18.0
 Publisher: Arcensoth
-VS Marketplace Link: https://marketplace.visualstudio.com/items?itemName=arcensoth.language-mcfunction
-
-<br />
-<br />
+VS Marketplace Link: https://marketplace.visualstudio.com/items?itemName=arcensoth.language-mcfunction <br /><br />
 
 Name: Minecraft Script <br />
 Id: Stevertus.mcscript <br />
