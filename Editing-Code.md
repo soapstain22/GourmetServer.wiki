@@ -8,7 +8,7 @@ Version: 3.4.16 <br />
 Publisher: SPGoding <br />
 VS Marketplace Link: https://marketplace.visualstudio.com/items?itemName=SPGoding.datapack-language-server <br /><br />
 
-Name: MC Datapack Utility
+Name: MC Datapack Utility <br />
 Id: ChenCMD.mc-datapack-utility <br />
 Description: Extensions that provide multiple features that are useful for developing Minecraft: Java Edition Datapack <br />
 Version: 2.1.11 <br />
