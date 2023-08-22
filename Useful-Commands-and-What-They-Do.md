@@ -1,6 +1,8 @@
 For everyone:
 
 /mvtp quest - this command can be used to teleport to the quest village which is currently a WIP.
+OR IF THAT DOESN'T WORK:
+/warp quest - does the same thing
 
 For developers:
 
