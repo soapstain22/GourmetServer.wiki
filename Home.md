@@ -1,5 +1,5 @@
 # Welcome to the Gourmet Server wiki!
-This is a semi-vanilla minecraft server running on java, powered by github.
+This is a semi-vanilla crossplay minecraft server running on java, powered by github.
 The server is intended to be used as a development environment, and while its not expected for you to know how to code, you should be able to make small changes easily through the use of pull requests or direct edits.
 - Resource Pack: https://github.com/soapstain22/GourmetResource
 - Data Pack: https://github.com/soapstain22/GourmetData
